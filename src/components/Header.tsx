@@ -21,8 +21,8 @@ export default function Header() {
               {/* Main Menu */}
               <div className="main-menu d-none d-lg-block">
                 <ul>
-                  <li className="active"><a className="navlink" href="#">Home</a></li>
-                  <li><a className="navlink" href="#">About</a></li>
+                  <li className="active"><a className="navlink" href="/">Home</a></li>
+                  <li><a className="navlink" href="/about">About</a></li>
                   <li>
                     <a className="navlink" href="#">Services</a>
                     <ul className="sub-menu">
@@ -62,8 +62,8 @@ export default function Header() {
                     </button>
                     <nav className="sidebar-nav">
                       <ul className="metismenu" id="mobile-menu">
-                        <li><a href="#">Home</a></li>
-                        <li><a href="#">About</a></li>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about">About</a></li>
                         <li>
                           <a className="has-arrow" href="#">Services</a>
                           <ul className="sub-menu">
